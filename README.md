@@ -1,2 +1,1 @@
-# Student-Management-System
-Java-based application to manage student records using OOP, collections, file handling and exception handling.
+A Java-Based Student Management System that performs student record management using Object-Oriented Programming, Collections Framework, File Handling and exception handling.
